@@ -31,8 +31,6 @@ Discover LogicMonitor Badge -https://certified.logicmonitor.com/fca385cb-4f65-4d
 
 LM Logs Badge - https://certified.logicmonitor.com/087bc6fc-04b8-499d-bd97-9e03dfa2ee3c#acc.Ecyx2ljD
 
-LM Collectors Badge -https://certified.logicmonitor.com/b4325cb9-1d40-4fad-a0b7-6822a9bc925b#acc.KptJ5hMR
-
 Certifications :- 
 
 LMCP - https://verify.skilljar.com/c/z85sr6nbpowq
